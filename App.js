@@ -59,9 +59,9 @@ function Servicos() {
   return (
     <View style={styles.section}>
       <Text style={styles.title}>Nossos Serviços</Text>
-      <Text>- Consultoria em TI</Text>
-      <Text>- Desenvolvimento de Software</Text>
-      <Text>- Suporte Técnico</Text>
+      <Text>- Guias</Text>
+      <Text>- Viajens internacionais</Text>
+      <Text>- Viajens nacionais</Text>
     </View>
   );
 }
